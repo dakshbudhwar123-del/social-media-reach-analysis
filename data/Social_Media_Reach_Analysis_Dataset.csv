@@ -1,0 +1,501 @@
+Post_ID,Platform,Post_Type,Reach,Impressions,Likes,Comments,Shares,Engagement_Rate,Posting_Time
+1,Instagram,Story,27944,38913,3574,428,757,17.03,Afternoon
+2,Facebook,Image,29019,32526,4496,244,156,16.87,Afternoon
+3,Instagram,Reel,47763,66300,4147,450,597,10.87,Night
+4,Facebook,Story,6860,26670,4474,345,72,71.3,Afternoon
+5,Instagram,Story,12107,25794,929,314,605,15.26,Morning
+6,Facebook,Image,28279,38403,3104,417,289,13.47,Evening
+7,LinkedIn,Reel,3284,17589,2207,146,426,84.62,Morning
+8,X (Twitter),Video,28535,35925,4233,201,399,16.94,Afternoon
+9,LinkedIn,Video,14183,24539,118,255,289,4.67,Afternoon
+10,Facebook,Video,35489,55051,2787,171,433,9.56,Afternoon
+11,Instagram,Reel,1756,10590,1931,333,798,174.37,Evening
+12,X (Twitter),Image,9615,28701,958,65,235,13.08,Afternoon
+13,X (Twitter),Video,4624,13718,1117,98,655,40.44,Evening
+14,Facebook,Reel,13543,27201,3851,54,276,30.87,Morning
+15,X (Twitter),Video,45149,58277,3332,491,573,9.74,Afternoon
+16,Facebook,Video,43716,49421,2200,455,447,7.1,Afternoon
+17,LinkedIn,Image,48670,63060,4786,58,365,10.7,Afternoon
+18,X (Twitter),Image,24944,32188,1911,21,524,9.85,Night
+19,Instagram,Story,2416,18647,4322,375,43,196.19,Evening
+20,LinkedIn,Reel,5797,21944,718,112,12,14.52,Night
+21,X (Twitter),Image,33968,38599,4228,337,654,15.36,Morning
+22,LinkedIn,Video,24414,29694,1857,31,202,8.56,Evening
+23,LinkedIn,Reel,37181,43724,1052,143,570,4.75,Afternoon
+24,X (Twitter),Image,31188,45277,3215,335,518,13.04,Afternoon
+25,LinkedIn,Image,10474,24014,4643,240,498,51.37,Evening
+26,Facebook,Image,28268,45273,1260,11,495,6.25,Evening
+27,Instagram,Reel,18405,35602,1555,385,244,11.87,Morning
+28,X (Twitter),Story,1835,20700,3184,239,748,227.3,Morning
+29,X (Twitter),Video,37436,48415,429,136,119,1.83,Evening
+30,LinkedIn,Video,3170,19151,647,221,707,49.68,Night
+31,Facebook,Video,7117,26217,720,275,368,19.15,Night
+32,LinkedIn,Image,9677,16482,4934,309,109,55.31,Night
+33,X (Twitter),Story,10320,14847,237,314,619,11.34,Evening
+34,Facebook,Story,48918,53272,2601,182,172,6.04,Afternoon
+35,Facebook,Story,43089,48306,1555,325,38,4.45,Night
+36,Instagram,Image,14226,22593,2421,347,378,22.11,Night
+37,X (Twitter),Image,17966,22788,4185,335,774,29.47,Evening
+38,X (Twitter),Reel,43687,52850,4807,389,184,12.31,Morning
+39,LinkedIn,Video,2654,10332,3081,194,526,143.22,Night
+40,X (Twitter),Story,22750,39903,3894,225,699,21.18,Night
+41,Facebook,Image,44227,62123,4071,145,535,10.74,Evening
+42,LinkedIn,Reel,23803,37754,1933,378,515,11.87,Evening
+43,LinkedIn,Story,3536,15528,4240,115,676,142.28,Afternoon
+44,Facebook,Video,37551,41074,4038,412,584,13.41,Afternoon
+45,Instagram,Video,7283,9102,4608,351,426,73.94,Morning
+46,Instagram,Video,1551,17875,3880,321,318,291.36,Morning
+47,LinkedIn,Story,5798,10441,3474,424,459,75.15,Afternoon
+48,LinkedIn,Image,10589,27265,4196,132,31,41.17,Night
+49,X (Twitter),Video,48066,62038,3454,488,656,9.57,Afternoon
+50,Instagram,Reel,24911,28596,3103,255,460,15.33,Evening
+51,LinkedIn,Video,44480,52877,4938,218,204,12.05,Morning
+52,Instagram,Story,30100,32689,1823,333,441,8.63,Morning
+53,LinkedIn,Image,47801,59608,1092,337,128,3.26,Night
+54,Facebook,Video,19156,32406,2838,191,172,16.71,Afternoon
+55,LinkedIn,Video,39369,52678,2510,52,723,8.34,Night
+56,Facebook,Image,21834,24586,4370,429,48,22.2,Afternoon
+57,X (Twitter),Reel,42934,52991,660,48,149,2.0,Morning
+58,LinkedIn,Image,12064,16451,4717,50,619,44.65,Night
+59,LinkedIn,Reel,35263,45941,1781,285,313,6.75,Evening
+60,LinkedIn,Reel,48052,49344,3984,344,526,10.1,Morning
+61,LinkedIn,Video,32150,40018,3467,50,72,11.16,Evening
+62,X (Twitter),Video,20571,38592,1124,313,460,9.22,Morning
+63,LinkedIn,Video,17132,26270,1612,499,310,14.13,Morning
+64,Facebook,Story,37451,40542,4160,373,604,13.72,Evening
+65,LinkedIn,Image,3927,6716,3180,248,739,106.11,Evening
+66,Instagram,Video,5573,19883,1544,68,376,35.67,Evening
+67,Instagram,Image,13406,24212,4578,301,520,40.27,Night
+68,LinkedIn,Video,23393,32745,3148,381,715,18.14,Evening
+69,Instagram,Reel,33632,40562,1353,168,36,4.63,Morning
+70,Instagram,Image,45825,54938,1241,369,575,4.77,Night
+71,Facebook,Story,4628,9279,327,297,75,15.1,Afternoon
+72,Instagram,Story,38078,48542,3380,116,752,11.16,Evening
+73,Instagram,Reel,15163,33856,137,454,787,9.09,Evening
+74,Facebook,Reel,32560,37678,60,140,635,2.56,Afternoon
+75,LinkedIn,Image,27028,28798,4194,500,617,19.65,Evening
+76,X (Twitter),Story,47001,63674,4023,383,408,10.24,Night
+77,X (Twitter),Video,20119,28158,3728,408,306,22.08,Night
+78,Facebook,Reel,9757,27551,1856,425,369,27.16,Evening
+79,X (Twitter),Story,41414,46313,1195,413,282,4.56,Afternoon
+80,Facebook,Reel,20854,23610,3354,276,536,19.98,Afternoon
+81,LinkedIn,Video,35393,40493,261,273,394,2.62,Afternoon
+82,Instagram,Image,18960,25278,834,255,52,6.02,Evening
+83,LinkedIn,Reel,3362,15263,4129,52,4,124.48,Afternoon
+84,Facebook,Image,33238,41569,1381,486,794,8.01,Night
+85,Instagram,Reel,10905,25657,1152,487,139,16.3,Evening
+86,Instagram,Reel,30386,49756,680,418,529,5.35,Evening
+87,Instagram,Video,41108,43473,374,372,402,2.79,Night
+88,Facebook,Video,30897,39168,1761,419,785,9.6,Evening
+89,Facebook,Story,38102,46641,4265,360,636,13.81,Afternoon
+90,LinkedIn,Reel,40807,59320,4013,457,784,12.88,Afternoon
+91,X (Twitter),Video,15215,26645,1784,96,477,15.49,Evening
+92,Instagram,Image,8574,20202,3518,221,306,47.18,Morning
+93,LinkedIn,Reel,34204,35457,1136,107,742,5.8,Morning
+94,Facebook,Video,4341,19815,2648,238,668,81.87,Evening
+95,LinkedIn,Video,37685,38550,3294,159,704,11.03,Evening
+96,Facebook,Video,33686,42290,3658,39,560,12.64,Morning
+97,Facebook,Image,46264,60374,148,397,399,2.04,Afternoon
+98,X (Twitter),Story,35448,36756,1595,492,419,7.07,Morning
+99,LinkedIn,Image,8669,16829,4555,145,461,59.53,Night
+100,X (Twitter),Video,40546,58601,2738,407,471,8.92,Morning
+101,X (Twitter),Video,28000,44945,3218,370,508,14.63,Evening
+102,LinkedIn,Video,46775,50367,2466,423,103,6.4,Afternoon
+103,LinkedIn,Story,38016,44266,1332,77,433,4.85,Afternoon
+104,Facebook,Reel,5113,20646,4698,146,38,95.48,Afternoon
+105,Facebook,Image,45902,60646,567,179,326,2.34,Afternoon
+106,Facebook,Image,26028,28206,333,391,463,4.56,Afternoon
+107,Instagram,Video,38979,41428,2258,296,602,8.1,Night
+108,X (Twitter),Image,11854,29466,1065,47,620,14.61,Afternoon
+109,Facebook,Image,34122,40617,2127,402,431,8.67,Morning
+110,Facebook,Story,14249,27302,987,93,46,7.9,Evening
+111,Facebook,Story,33788,50044,2002,249,33,6.76,Afternoon
+112,LinkedIn,Story,27525,28028,2848,483,478,13.84,Morning
+113,X (Twitter),Story,7220,26265,3827,432,668,68.24,Afternoon
+114,LinkedIn,Image,22270,38636,1640,408,442,11.18,Afternoon
+115,Facebook,Story,6223,6813,4758,355,521,90.54,Morning
+116,LinkedIn,Story,26275,45945,2021,172,126,8.83,Afternoon
+117,Instagram,Reel,14479,22773,3670,244,219,28.54,Evening
+118,X (Twitter),Video,45767,49733,3928,367,217,9.86,Night
+119,Facebook,Reel,8818,24737,562,315,47,10.48,Evening
+120,Facebook,Reel,9976,11238,2235,418,292,29.52,Morning
+121,Instagram,Video,18840,25726,1049,454,627,11.31,Evening
+122,LinkedIn,Video,44127,53903,4528,290,282,11.56,Night
+123,Facebook,Reel,24272,37845,324,188,260,3.18,Evening
+124,LinkedIn,Image,37503,51853,1072,388,449,5.09,Night
+125,X (Twitter),Reel,47518,57402,2739,106,108,6.21,Evening
+126,LinkedIn,Reel,48432,63946,4266,113,753,10.6,Evening
+127,LinkedIn,Image,15120,16065,4687,71,538,35.03,Night
+128,Facebook,Video,6763,20697,3453,451,755,68.89,Night
+129,Instagram,Video,31946,43585,1417,480,102,6.26,Morning
+130,X (Twitter),Image,16108,32784,3988,192,426,28.59,Afternoon
+131,Facebook,Reel,3236,11323,393,173,636,37.14,Morning
+132,Instagram,Image,8968,21706,2199,281,456,32.74,Morning
+133,X (Twitter),Reel,15000,34059,2147,134,756,20.25,Evening
+134,Facebook,Video,1649,4956,433,129,493,63.98,Morning
+135,Instagram,Video,7034,19373,3125,15,299,48.89,Night
+136,LinkedIn,Image,37882,51413,1960,422,623,7.93,Night
+137,X (Twitter),Reel,42322,55854,3808,388,701,11.57,Night
+138,Facebook,Reel,23149,35255,2123,165,210,10.79,Afternoon
+139,LinkedIn,Image,35597,49776,2974,141,757,10.88,Night
+140,X (Twitter),Reel,21688,32797,120,290,633,4.81,Night
+141,Instagram,Reel,47392,51927,351,313,400,2.25,Evening
+142,Instagram,Reel,39863,57135,324,50,420,1.99,Evening
+143,Instagram,Reel,39626,53608,261,410,558,3.1,Night
+144,LinkedIn,Story,45044,59158,1332,408,174,4.25,Night
+145,Facebook,Image,4543,22859,2286,436,151,63.24,Night
+146,Facebook,Image,14694,15428,2134,74,303,17.09,Night
+147,Facebook,Story,28207,41433,4163,121,415,16.66,Night
+148,X (Twitter),Video,27903,41380,3482,102,635,15.12,Evening
+149,X (Twitter),Reel,4759,22190,1310,431,191,40.6,Night
+150,Instagram,Story,47983,57345,1086,370,238,3.53,Afternoon
+151,X (Twitter),Reel,43634,48628,2508,191,641,7.65,Afternoon
+152,X (Twitter),Reel,31951,50471,3250,416,785,13.93,Evening
+153,Facebook,Video,21358,40903,3649,385,227,19.95,Afternoon
+154,LinkedIn,Image,22341,31010,3195,215,567,17.8,Morning
+155,X (Twitter),Image,20066,26611,2310,222,184,13.54,Afternoon
+156,Facebook,Story,10749,24528,4527,395,797,53.2,Evening
+157,Instagram,Image,46990,48814,4989,328,124,11.58,Evening
+158,Instagram,Reel,48464,60271,3498,38,422,8.17,Morning
+159,Instagram,Reel,49893,52458,221,441,734,2.8,Morning
+160,LinkedIn,Story,41218,46790,4194,118,741,12.26,Afternoon
+161,Instagram,Image,9918,24256,102,260,242,6.09,Night
+162,X (Twitter),Video,10656,11746,1417,400,560,22.31,Morning
+163,LinkedIn,Reel,30789,37781,2274,186,279,8.9,Afternoon
+164,X (Twitter),Reel,4608,22252,860,306,524,36.68,Evening
+165,LinkedIn,Video,38354,52577,4351,391,526,13.74,Afternoon
+166,Instagram,Story,17828,31601,1235,149,30,7.93,Evening
+167,Facebook,Story,30237,38603,77,333,29,1.45,Afternoon
+168,X (Twitter),Story,24247,29773,4372,396,632,22.27,Evening
+169,LinkedIn,Image,5892,17825,2879,413,395,62.58,Morning
+170,Instagram,Story,19481,32163,3961,52,138,21.31,Evening
+171,X (Twitter),Video,38038,46653,2465,294,738,9.19,Afternoon
+172,Instagram,Story,35122,52958,2810,475,404,10.5,Morning
+173,Facebook,Image,10335,12913,4174,407,68,44.98,Evening
+174,Instagram,Reel,15178,30180,4771,323,527,37.03,Night
+175,X (Twitter),Story,39448,48825,800,262,267,3.37,Afternoon
+176,LinkedIn,Image,25364,43673,2932,74,200,12.64,Morning
+177,Facebook,Story,4103,15410,2086,182,744,73.41,Evening
+178,Facebook,Video,16524,35315,4205,343,795,32.33,Evening
+179,LinkedIn,Video,32622,41975,813,444,77,4.09,Night
+180,Facebook,Image,18099,31059,2931,323,601,21.3,Afternoon
+181,X (Twitter),Reel,5899,20885,943,123,41,18.77,Evening
+182,Facebook,Video,21851,36789,783,447,312,7.06,Night
+183,Instagram,Image,6878,18503,1726,143,735,37.86,Night
+184,Facebook,Reel,34653,45126,3549,144,337,11.63,Evening
+185,Facebook,Story,28513,43737,4954,200,193,18.75,Afternoon
+186,Instagram,Image,20778,33775,3567,92,508,20.05,Morning
+187,Facebook,Image,5997,17968,4293,116,676,84.79,Morning
+188,X (Twitter),Image,24976,28166,97,126,745,3.88,Night
+189,Facebook,Video,22288,36656,578,392,128,4.93,Night
+190,Facebook,Video,17752,25989,1694,54,359,11.87,Night
+191,Instagram,Video,47852,56184,1075,77,102,2.62,Evening
+192,LinkedIn,Story,35951,49373,2918,149,597,10.19,Night
+193,Instagram,Story,6946,9017,1578,165,192,27.86,Evening
+194,Facebook,Story,25022,41106,2689,50,515,13.0,Afternoon
+195,Facebook,Reel,16060,26386,2035,132,124,14.27,Morning
+196,LinkedIn,Story,35902,40243,907,179,435,4.24,Morning
+197,Instagram,Video,29443,38583,3569,98,265,13.35,Afternoon
+198,Facebook,Image,8846,21557,1005,57,104,13.18,Evening
+199,Instagram,Reel,28133,41492,1973,283,222,8.81,Afternoon
+200,X (Twitter),Image,21912,33375,620,157,390,5.33,Morning
+201,Facebook,Image,42151,44355,140,439,576,2.74,Night
+202,Instagram,Image,28866,32464,3089,123,109,11.5,Afternoon
+203,LinkedIn,Image,18685,21895,3411,209,436,21.71,Morning
+204,Facebook,Video,21948,27728,4935,300,533,26.28,Morning
+205,LinkedIn,Video,24849,44113,2191,377,437,12.09,Afternoon
+206,LinkedIn,Reel,13445,22475,3167,485,565,31.36,Afternoon
+207,Instagram,Reel,21740,32195,4722,389,18,23.59,Morning
+208,LinkedIn,Story,49830,67613,1961,107,436,5.03,Evening
+209,Instagram,Image,7762,12037,645,211,306,14.97,Evening
+210,LinkedIn,Story,38888,43603,1474,107,179,4.53,Evening
+211,X (Twitter),Video,43752,59402,129,380,786,2.96,Afternoon
+212,Facebook,Video,46252,63820,1723,30,105,4.02,Afternoon
+213,Facebook,Story,17989,19242,3185,203,4,18.86,Evening
+214,Facebook,Image,46613,66451,602,196,653,3.11,Morning
+215,LinkedIn,Reel,23838,34745,1419,310,536,9.5,Evening
+216,LinkedIn,Story,4744,12139,4095,112,775,105.02,Afternoon
+217,X (Twitter),Story,8749,10088,843,76,562,16.93,Morning
+218,Instagram,Story,2481,8877,2193,107,738,122.45,Afternoon
+219,X (Twitter),Story,41111,52521,2964,221,434,8.8,Night
+220,Instagram,Reel,38793,55280,4123,211,372,12.13,Morning
+221,X (Twitter),Reel,48674,49886,4703,78,4,9.83,Night
+222,LinkedIn,Story,42695,47407,1863,415,258,5.94,Morning
+223,LinkedIn,Image,42240,43411,4556,378,393,12.61,Afternoon
+224,LinkedIn,Video,31955,42997,435,231,463,3.53,Evening
+225,Facebook,Image,5236,13738,2867,254,697,72.92,Afternoon
+226,Instagram,Reel,26870,43168,2637,301,616,13.23,Morning
+227,Facebook,Image,34552,37252,3693,150,338,12.1,Evening
+228,Instagram,Video,18942,29793,901,362,238,7.92,Morning
+229,LinkedIn,Video,40969,47394,4601,300,67,12.13,Morning
+230,LinkedIn,Video,21557,41081,4779,144,721,26.18,Afternoon
+231,Instagram,Story,11974,25374,741,121,407,10.6,Evening
+232,Instagram,Reel,8008,15163,1488,95,735,28.95,Evening
+233,Instagram,Video,33229,46893,4081,375,286,14.27,Night
+234,Instagram,Story,31709,39640,4599,237,381,16.45,Afternoon
+235,Facebook,Image,46401,53618,1562,388,680,5.67,Afternoon
+236,Facebook,Image,4891,18255,2503,341,786,74.22,Afternoon
+237,LinkedIn,Video,7325,18147,3481,184,359,54.94,Morning
+238,LinkedIn,Story,1338,19815,2716,469,424,269.73,Night
+239,LinkedIn,Video,4597,19708,147,126,213,10.57,Morning
+240,X (Twitter),Reel,26787,32632,485,80,113,2.53,Afternoon
+241,Instagram,Video,23855,40571,356,246,202,3.37,Night
+242,Facebook,Reel,17871,37760,2802,488,625,21.91,Evening
+243,LinkedIn,Image,5226,13387,1986,35,725,52.54,Night
+244,LinkedIn,Video,39760,45325,1967,293,494,6.93,Afternoon
+245,Instagram,Video,45409,58083,1792,218,698,5.96,Afternoon
+246,Facebook,Story,18335,21596,3346,349,78,20.58,Afternoon
+247,X (Twitter),Video,14649,30229,3327,192,495,27.4,Morning
+248,LinkedIn,Video,3175,15119,3486,8,798,135.18,Afternoon
+249,LinkedIn,Story,4042,18430,3856,229,83,103.12,Evening
+250,X (Twitter),Image,15886,28896,754,481,280,9.54,Afternoon
+251,Instagram,Story,39556,55690,4750,306,373,13.72,Night
+252,Facebook,Story,6651,9007,4977,402,143,83.03,Afternoon
+253,LinkedIn,Image,46679,61790,1747,295,591,5.64,Night
+254,Instagram,Story,32381,36376,4673,247,22,15.26,Night
+255,X (Twitter),Image,49072,56239,3220,208,457,7.92,Afternoon
+256,Instagram,Image,24033,42730,355,174,564,4.55,Night
+257,Instagram,Image,2225,20055,1599,460,795,128.27,Night
+258,Facebook,Video,10640,13946,3338,380,473,39.39,Afternoon
+259,LinkedIn,Story,12693,21934,1162,452,713,18.33,Afternoon
+260,LinkedIn,Video,30861,42892,3771,50,537,14.12,Morning
+261,Facebook,Reel,2748,4878,2955,354,387,134.5,Night
+262,Instagram,Reel,29921,33557,4033,467,626,17.13,Afternoon
+263,Facebook,Story,22413,39289,527,444,19,4.42,Night
+264,Instagram,Image,1716,18833,2435,179,422,176.92,Afternoon
+265,Facebook,Image,34082,35492,4961,492,538,17.58,Morning
+266,LinkedIn,Reel,17576,35316,3145,430,645,24.01,Evening
+267,Instagram,Image,44547,61228,229,334,643,2.71,Night
+268,Instagram,Video,45895,63112,1894,205,88,4.77,Morning
+269,X (Twitter),Video,31158,49183,3636,66,195,12.51,Morning
+270,X (Twitter),Reel,40913,43439,4576,165,99,11.83,Night
+271,Facebook,Image,46954,60490,1428,135,699,4.82,Evening
+272,Facebook,Reel,36633,40443,430,159,582,3.2,Morning
+273,LinkedIn,Story,19293,29784,1646,73,5,8.94,Evening
+274,Instagram,Reel,26264,38721,3553,66,168,14.42,Night
+275,LinkedIn,Video,11833,24296,1226,440,563,18.84,Morning
+276,LinkedIn,Story,19194,34219,2782,496,766,21.07,Afternoon
+277,Instagram,Reel,1955,4388,4694,280,623,286.29,Afternoon
+278,X (Twitter),Story,8994,11185,3412,302,411,45.86,Afternoon
+279,X (Twitter),Reel,31610,37894,458,103,162,2.29,Afternoon
+280,X (Twitter),Video,41270,53896,56,438,6,1.21,Evening
+281,X (Twitter),Story,25612,32304,1623,478,30,8.32,Night
+282,Facebook,Video,3256,21005,1885,333,6,68.3,Morning
+283,X (Twitter),Image,6317,19871,2875,352,707,62.28,Afternoon
+284,X (Twitter),Reel,45957,55190,1631,463,745,6.18,Night
+285,X (Twitter),Story,35982,54895,286,355,643,3.57,Afternoon
+286,LinkedIn,Video,36389,52848,2082,445,413,8.08,Evening
+287,X (Twitter),Story,23575,43222,2017,440,732,13.53,Evening
+288,LinkedIn,Story,17341,23318,2266,121,220,15.03,Night
+289,Facebook,Image,24988,44447,3974,380,760,20.47,Night
+290,Instagram,Reel,22294,34658,1737,397,789,13.11,Evening
+291,Instagram,Reel,45628,46947,1568,375,780,5.97,Night
+292,LinkedIn,Video,49911,66681,4216,456,583,10.53,Night
+293,Instagram,Image,21622,32295,1485,258,279,9.35,Afternoon
+294,X (Twitter),Story,5722,9462,4118,331,628,88.73,Night
+295,Facebook,Story,20887,37452,2976,184,586,17.93,Afternoon
+296,Facebook,Story,40922,56729,887,402,596,4.61,Evening
+297,X (Twitter),Reel,45032,52464,4876,238,372,12.18,Night
+298,LinkedIn,Story,13416,25979,2301,40,725,22.85,Morning
+299,Instagram,Story,25354,37117,3662,389,548,18.14,Evening
+300,Facebook,Story,39581,44204,4075,430,76,11.57,Morning
+301,Facebook,Story,46258,52039,4499,140,485,11.08,Afternoon
+302,Facebook,Image,31708,35064,288,180,613,3.41,Afternoon
+303,Facebook,Reel,43685,45021,2577,482,735,8.68,Afternoon
+304,Facebook,Image,37745,44465,4465,341,267,13.44,Evening
+305,LinkedIn,Story,25727,44836,885,203,604,6.58,Morning
+306,LinkedIn,Image,38377,45358,3276,444,776,11.72,Afternoon
+307,Facebook,Reel,37527,49806,4793,105,684,14.87,Evening
+308,LinkedIn,Video,28042,32124,4113,407,317,17.25,Morning
+309,Instagram,Video,45987,60610,1704,167,758,5.72,Morning
+310,X (Twitter),Reel,45265,60181,1475,92,217,3.94,Evening
+311,LinkedIn,Story,40064,57852,4559,18,482,12.63,Evening
+312,Instagram,Image,46842,64138,1602,268,435,4.92,Afternoon
+313,X (Twitter),Image,9921,17422,1915,385,185,25.05,Night
+314,X (Twitter),Image,42823,44193,1525,350,187,4.82,Night
+315,LinkedIn,Video,12410,13997,3731,389,454,36.86,Night
+316,Facebook,Story,34023,35589,4093,53,400,13.36,Night
+317,X (Twitter),Image,8377,20882,977,62,454,17.82,Evening
+318,Instagram,Story,10296,13086,2088,493,561,30.52,Morning
+319,LinkedIn,Reel,4401,22370,4680,407,187,119.84,Evening
+320,X (Twitter),Image,27029,45481,1983,414,509,10.75,Morning
+321,Instagram,Reel,29585,32821,391,306,728,4.82,Night
+322,Instagram,Story,7861,26420,1349,482,562,30.44,Evening
+323,Facebook,Video,13358,18844,4637,462,18,38.31,Evening
+324,Facebook,Video,24593,36564,1821,174,75,8.42,Afternoon
+325,X (Twitter),Image,42847,50037,4832,23,251,11.92,Evening
+326,LinkedIn,Video,44768,56001,2138,129,151,5.4,Evening
+327,Facebook,Reel,32110,36373,1456,85,80,5.05,Night
+328,LinkedIn,Story,39535,51885,4585,418,746,14.54,Morning
+329,LinkedIn,Image,9806,12216,3628,126,743,45.86,Morning
+330,Instagram,Video,35374,37216,3521,62,254,10.85,Evening
+331,X (Twitter),Story,9845,10517,3202,26,442,37.28,Evening
+332,X (Twitter),Reel,47333,49979,1410,212,11,3.45,Morning
+333,Instagram,Video,3613,22056,4966,28,518,152.56,Night
+334,LinkedIn,Video,37435,53770,2828,96,163,8.25,Evening
+335,Instagram,Image,39475,47627,1667,408,129,5.58,Morning
+336,Instagram,Video,42094,55093,3060,262,120,8.18,Evening
+337,LinkedIn,Story,25016,37263,885,218,123,4.9,Evening
+338,LinkedIn,Image,32900,47410,2250,320,229,8.51,Morning
+339,Facebook,Image,6955,7780,2531,362,258,45.31,Evening
+340,X (Twitter),Image,13083,15355,2376,454,130,22.62,Morning
+341,LinkedIn,Story,20340,29250,1164,249,471,9.26,Night
+342,LinkedIn,Story,2976,15343,868,213,673,58.94,Night
+343,X (Twitter),Video,15410,33823,4460,234,256,32.12,Afternoon
+344,Instagram,Story,13630,27606,1173,40,569,13.07,Morning
+345,X (Twitter),Image,30510,33165,949,389,200,5.04,Afternoon
+346,Instagram,Image,17695,35223,4982,104,677,32.57,Afternoon
+347,LinkedIn,Reel,7797,15113,3253,362,56,47.08,Evening
+348,Facebook,Story,30771,46848,559,317,355,4.0,Evening
+349,X (Twitter),Image,1042,12420,3473,346,209,386.56,Night
+350,X (Twitter),Story,19748,28264,3558,233,417,21.31,Afternoon
+351,Facebook,Reel,34569,39258,2518,172,247,8.5,Afternoon
+352,Facebook,Reel,43526,56653,3587,139,297,9.24,Night
+353,LinkedIn,Reel,4947,6769,1343,266,280,38.18,Morning
+354,X (Twitter),Image,37053,38219,2063,323,486,7.75,Night
+355,Facebook,Video,32812,46810,4506,81,154,14.45,Morning
+356,LinkedIn,Image,23660,24688,4850,491,590,25.07,Evening
+357,Facebook,Image,49744,50978,588,313,734,3.29,Night
+358,Instagram,Reel,23493,25289,3151,238,125,14.96,Morning
+359,Facebook,Video,16673,33982,104,32,284,2.52,Afternoon
+360,X (Twitter),Story,27664,44490,3106,415,655,15.1,Afternoon
+361,Instagram,Video,10995,16672,1350,410,759,22.91,Evening
+362,LinkedIn,Video,15010,23174,1536,113,241,12.59,Afternoon
+363,X (Twitter),Story,16809,32142,3160,427,528,24.48,Night
+364,LinkedIn,Story,6275,12887,4891,285,154,84.94,Morning
+365,Instagram,Image,3411,6701,2887,128,302,97.24,Morning
+366,LinkedIn,Image,24078,26191,1908,92,173,9.02,Afternoon
+367,Facebook,Reel,34406,48868,3125,399,480,11.64,Morning
+368,Instagram,Story,20906,37523,339,353,453,5.48,Afternoon
+369,Instagram,Reel,13154,30619,3325,359,613,32.67,Night
+370,Facebook,Story,47412,53537,1489,32,711,4.71,Afternoon
+371,LinkedIn,Image,46140,50841,2418,104,61,5.6,Night
+372,Instagram,Reel,40817,43536,4458,371,761,13.7,Afternoon
+373,LinkedIn,Reel,16475,32388,3360,323,160,23.33,Evening
+374,LinkedIn,Video,38139,50970,1050,474,330,4.86,Morning
+375,Instagram,Image,12172,15471,3650,270,55,32.66,Afternoon
+376,Instagram,Video,30626,49676,1231,326,485,6.67,Morning
+377,Facebook,Image,37566,45761,1412,56,190,4.41,Afternoon
+378,Instagram,Video,44077,47641,4449,435,32,11.15,Morning
+379,Instagram,Reel,34596,45347,4767,185,383,15.42,Evening
+380,Instagram,Video,46006,62185,2507,60,489,6.64,Evening
+381,LinkedIn,Video,16130,28406,3617,236,475,26.83,Morning
+382,LinkedIn,Image,37476,47457,2172,310,109,6.91,Night
+383,Instagram,Image,2202,15140,4464,409,761,255.86,Afternoon
+384,Instagram,Story,17822,30045,186,468,452,6.21,Morning
+385,Facebook,Story,38877,40427,1424,200,157,4.58,Night
+386,Instagram,Video,26356,36501,3969,328,128,16.79,Afternoon
+387,Instagram,Video,25662,27051,1972,132,174,8.88,Night
+388,LinkedIn,Video,13367,21060,277,266,143,5.13,Night
+389,LinkedIn,Story,3506,12337,3197,369,511,116.29,Evening
+390,Instagram,Story,2982,6656,4670,123,61,162.78,Morning
+391,LinkedIn,Video,3661,23637,1681,98,733,68.62,Evening
+392,X (Twitter),Video,6597,26107,1026,346,362,26.28,Evening
+393,LinkedIn,Reel,12445,30430,1548,66,795,19.36,Morning
+394,X (Twitter),Image,14014,18293,4350,148,275,34.06,Evening
+395,X (Twitter),Story,11852,27475,2357,473,363,26.94,Morning
+396,LinkedIn,Video,45630,53731,3345,84,319,8.21,Afternoon
+397,Facebook,Reel,42562,44797,1597,158,109,4.38,Night
+398,Instagram,Reel,27913,44452,919,231,304,5.21,Night
+399,X (Twitter),Story,11316,13463,3100,94,447,32.18,Evening
+400,Facebook,Video,43401,46255,544,463,751,4.05,Evening
+401,LinkedIn,Reel,11588,29152,979,319,791,18.03,Morning
+402,Instagram,Reel,17339,29436,3179,439,648,24.6,Night
+403,Instagram,Video,15378,17365,2137,255,391,18.1,Afternoon
+404,X (Twitter),Video,1674,6907,949,205,184,79.93,Afternoon
+405,X (Twitter),Video,30097,42740,3761,168,190,13.69,Afternoon
+406,Facebook,Image,23054,32190,648,199,12,3.73,Afternoon
+407,LinkedIn,Image,38616,46801,2277,444,158,7.46,Morning
+408,Facebook,Video,37885,43619,1925,414,722,8.08,Morning
+409,LinkedIn,Video,10293,14753,1047,345,63,14.14,Morning
+410,X (Twitter),Video,3652,5576,73,131,87,7.97,Evening
+411,Instagram,Reel,2854,18918,487,258,751,52.42,Afternoon
+412,LinkedIn,Story,17401,23765,4082,171,461,27.09,Morning
+413,Facebook,Story,29015,36834,922,229,754,6.57,Afternoon
+414,Instagram,Reel,15089,21522,4955,34,489,36.3,Night
+415,Instagram,Video,44524,51650,553,306,603,3.28,Night
+416,X (Twitter),Image,44060,52990,4425,92,349,11.04,Evening
+417,Facebook,Image,2406,4664,2622,131,137,120.12,Night
+418,Facebook,Video,23880,28561,3479,86,747,18.06,Night
+419,Facebook,Story,35821,47059,228,81,380,1.92,Evening
+420,LinkedIn,Image,14235,16570,4354,160,627,36.12,Evening
+421,LinkedIn,Reel,25326,31031,1303,291,477,8.18,Night
+422,Instagram,Reel,37055,41899,4641,56,662,14.46,Afternoon
+423,Instagram,Story,45903,62729,3452,24,333,8.3,Evening
+424,X (Twitter),Video,30870,40027,2094,11,546,8.59,Evening
+425,LinkedIn,Video,15522,24387,4002,353,708,32.62,Evening
+426,Facebook,Video,7468,19417,84,275,445,10.77,Night
+427,Facebook,Story,32396,33744,1608,482,372,7.6,Evening
+428,LinkedIn,Reel,2597,16652,2339,400,212,113.63,Evening
+429,Instagram,Story,40038,57307,3807,431,690,12.31,Afternoon
+430,Instagram,Image,16629,18790,2321,418,42,16.72,Afternoon
+431,LinkedIn,Video,1417,2021,574,9,122,49.75,Afternoon
+432,Facebook,Story,15763,19913,365,312,766,9.15,Morning
+433,LinkedIn,Story,46865,56801,4429,96,21,9.7,Afternoon
+434,LinkedIn,Video,34457,40721,2009,327,701,8.81,Night
+435,Facebook,Reel,17523,33981,3620,73,654,24.81,Morning
+436,Facebook,Image,12274,30065,4073,106,431,37.56,Night
+437,LinkedIn,Image,10771,24736,2739,354,243,30.97,Afternoon
+438,Facebook,Video,16589,36351,1661,179,759,15.67,Night
+439,Instagram,Image,11637,23673,2689,476,98,28.04,Night
+440,X (Twitter),Story,21657,27953,1402,411,550,10.91,Night
+441,Facebook,Reel,14395,30274,4432,474,514,37.65,Evening
+442,X (Twitter),Video,49362,66605,2923,375,650,8.0,Morning
+443,Instagram,Reel,39201,49038,844,429,128,3.57,Night
+444,X (Twitter),Video,11065,16033,2112,342,135,23.4,Night
+445,LinkedIn,Reel,48025,64678,2594,483,333,7.1,Afternoon
+446,X (Twitter),Image,5351,9779,2591,355,753,69.13,Afternoon
+447,LinkedIn,Reel,30508,39529,3858,89,336,14.04,Afternoon
+448,Facebook,Reel,10866,23076,4937,298,44,48.58,Afternoon
+449,Facebook,Image,13134,24486,535,382,10,7.06,Morning
+450,Instagram,Image,46026,52754,1504,88,523,4.6,Night
+451,Instagram,Video,16026,24416,3706,407,58,26.03,Afternoon
+452,LinkedIn,Image,3082,12043,1801,309,152,73.39,Evening
+453,Instagram,Story,10426,29868,2150,50,734,28.14,Evening
+454,LinkedIn,Image,29335,32823,1987,131,474,8.84,Morning
+455,LinkedIn,Video,28275,35813,3218,39,9,11.55,Afternoon
+456,X (Twitter),Story,47797,51159,711,282,4,2.09,Night
+457,Facebook,Story,15031,28352,1512,401,415,15.49,Afternoon
+458,Instagram,Reel,7120,12276,713,281,409,19.71,Afternoon
+459,Instagram,Video,1127,2469,3479,439,634,403.9,Morning
+460,Facebook,Story,48190,52069,3228,385,210,7.93,Night
+461,LinkedIn,Story,38661,43646,421,450,404,3.3,Night
+462,LinkedIn,Video,12302,27913,2682,496,544,30.26,Night
+463,Facebook,Image,43768,48899,2571,165,770,8.01,Night
+464,X (Twitter),Video,36592,52701,4133,425,463,13.72,Morning
+465,Facebook,Reel,37556,53530,3275,354,267,10.37,Afternoon
+466,LinkedIn,Story,36143,46940,2573,228,132,8.11,Afternoon
+467,LinkedIn,Image,10122,20920,4792,115,515,53.57,Night
+468,Instagram,Video,49554,67017,3106,136,447,7.44,Afternoon
+469,Facebook,Reel,12145,16882,3846,200,750,39.49,Night
+470,Facebook,Video,24293,35405,2064,146,306,10.36,Night
+471,Facebook,Image,38992,43776,2965,340,98,8.73,Morning
+472,LinkedIn,Image,34218,37145,2595,55,700,9.79,Night
+473,Instagram,Story,9569,18041,793,486,440,17.96,Evening
+474,X (Twitter),Video,15224,29877,4260,90,637,32.76,Evening
+475,LinkedIn,Reel,38384,41719,4330,152,44,11.79,Evening
+476,Facebook,Story,9653,13659,622,203,382,12.5,Evening
+477,Instagram,Reel,25958,38562,1087,175,455,6.61,Morning
+478,Facebook,Reel,28619,48223,906,320,217,5.04,Night
+479,Facebook,Reel,21864,40621,3799,223,100,18.85,Evening
+480,Instagram,Story,25746,39470,1707,497,3,8.57,Evening
+481,Instagram,Video,37095,55399,3748,454,487,12.64,Night
+482,Instagram,Story,15901,27325,218,187,13,2.63,Morning
+483,LinkedIn,Story,28007,44863,3645,333,760,16.92,Evening
+484,Instagram,Story,19969,26372,2075,412,324,14.08,Morning
+485,X (Twitter),Reel,15118,21393,1245,133,381,11.64,Morning
+486,Facebook,Reel,25261,39667,1070,32,663,6.99,Night
+487,Instagram,Reel,24520,41281,4634,284,287,21.23,Night
+488,Facebook,Image,23190,29775,4193,139,642,21.45,Evening
+489,Facebook,Video,32102,35244,478,413,214,3.44,Evening
+490,X (Twitter),Image,34655,45281,3542,23,630,12.11,Night
+491,LinkedIn,Story,6850,21963,2933,89,24,44.47,Night
+492,Instagram,Story,28859,31150,1041,389,574,6.94,Morning
+493,Instagram,Reel,14984,34491,2451,75,509,20.25,Evening
+494,LinkedIn,Video,48110,61009,716,422,208,2.8,Evening
+495,LinkedIn,Video,12746,24461,1612,468,566,20.76,Night
+496,LinkedIn,Image,39131,52071,3575,312,569,11.39,Morning
+497,Facebook,Story,19582,22732,57,315,390,3.89,Evening
+498,X (Twitter),Image,5882,25620,89,268,678,17.6,Afternoon
+499,LinkedIn,Video,9753,23719,203,292,110,6.2,Morning
+500,LinkedIn,Video,47491,63390,3323,23,565,8.24,Morning
